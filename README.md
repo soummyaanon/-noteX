@@ -50,3 +50,8 @@ We welcome contributions to this project! If you'd like to contribute, please fo
 
 7. **Create a Pull Request**: Go to the original repository on GitHub and create a pull request from your forked repository. Provide a clear description of your changes and why they are necessary.
 
+
+
+## Author
+
+Built by [Soumyaranjan Panda](https://soumyapanda.dev), AI Engineer.
